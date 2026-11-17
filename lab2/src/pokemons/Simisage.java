@@ -1,3 +1,5 @@
+package pokemons;
+import attacks.*;
 public final class Simisage extends Pansage {
 
     public Simisage(String name, int level) {

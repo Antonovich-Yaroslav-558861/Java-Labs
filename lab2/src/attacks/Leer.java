@@ -1,23 +1,22 @@
+package attacks;
 import ru.ifmo.se.pokemon.Pokemon;
 import ru.ifmo.se.pokemon.Stat;
 import ru.ifmo.se.pokemon.StatusMove;
 import ru.ifmo.se.pokemon.Type;
-import ru.ifmo.se.pokemon.Effect;
 
-public final class Swagger extends StatusMove {
-    public Swagger() {
-        super(Type.NORMAL, 0, 85);
+public final class Leer extends StatusMove {
+    public Leer() {
+        super(Type.NORMAL, 0, 100);
     }
 
     @Override
     protected void applyOppEffects(Pokemon pokemon) {
-        pokemon.setMod(Stat.ATTACK, 2);
-        Effect.confuse(pokemon);
+        pokemon.setMod(Stat.DEFENSE, -1);
     }
 
     @Override
     protected String describe() {
-        return "использует Swagger";
+        return "использует Leer";
     }
 }
 

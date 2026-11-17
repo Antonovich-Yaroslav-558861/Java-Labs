@@ -1,3 +1,5 @@
+package pokemons;
+import attacks.*;
 public class Porygon2 extends Porygon {
 
     public Porygon2(String name, int level) {

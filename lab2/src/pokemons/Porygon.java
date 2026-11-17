@@ -1,3 +1,5 @@
+package pokemons;
+import attacks.*;
 import ru.ifmo.se.pokemon.Pokemon;
 import ru.ifmo.se.pokemon.Type;
 
