@@ -3,6 +3,7 @@
 *.exe
 .vscode/
 my_notes/
+other/
 
 # Собранные архивы (но библиотеки в lib разрешены)
 *.jar
@@ -13,3 +14,4 @@ my_notes/
 *.docx
 *.txt
 *.pdf
+Lab3_UML_Final.drawio
